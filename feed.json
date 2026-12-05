@@ -1,0 +1,731 @@
+{
+  "generated_at": "2026-12-05T14:44:03Z",
+  "count": 71,
+  "events": [
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/ga",
+      "ts": "2026-12-05T06:13:07Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/ga/actions/runs/47487732430",
+      "workflow": "Auto-Update Demerzel Submodule"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-04 UTC — TARS typed knowledge relations lose semantics on the MCP assert path.** OPEN [#423](https://github.com/GuitarAlchemist/tars/issues/423), classified Strong. Direct source re",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-05T03:10:07Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7430844526"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-04 UTC — GA chatbot QA freshness crossed its failure threshold, and the incident misattributes the cause.** [#979](https://github.com/GuitarAlchemist/ga/issues/979) opened after nat",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-05T03:09:58Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7430842643"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "master",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/Demerzel",
+      "ts": "2026-12-04T21:31:53Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/Demerzel/actions/runs/47429140967",
+      "workflow": "Ecosystem Freshness"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/ix",
+      "ts": "2026-12-04T21:02:34Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/ix/actions/runs/47419548313",
+      "workflow": "CI"
+    },
+    {
+      "action": "labeled",
+      "actor": "github-actions[bot]",
+      "label": "needs-triage",
+      "number": 979,
+      "repo": "GuitarAlchemist/ga",
+      "title": "[meta] Chatbot QA snapshot stale — producer not landing daily snapshots",
+      "ts": "2026-12-04T20:38:57Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/979"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "number": 979,
+      "repo": "GuitarAlchemist/ga",
+      "snippet": "🤖 Hi @spareilleux, I've received your request, and I'm working on it now! You can track my progress [in the logs](https://github.com/GuitarAlchemist/ga/actions/runs/47420610722) for more details.",
+      "title": "[meta] Chatbot QA snapshot stale — producer not landing daily snapshots",
+      "ts": "2026-12-04T20:38:26Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/979#issuecomment-7423604398"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/ga",
+      "ts": "2026-12-04T20:38:17Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/ga/actions/runs/47420522353",
+      "workflow": "Chatbot QA Freshness"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "label": null,
+      "number": 979,
+      "repo": "GuitarAlchemist/ga",
+      "title": "[meta] Chatbot QA snapshot stale — producer not landing daily snapshots",
+      "ts": "2026-12-04T20:38:16Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/979"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "chatbot",
+      "number": 979,
+      "repo": "GuitarAlchemist/ga",
+      "title": "[meta] Chatbot QA snapshot stale — producer not landing daily snapshots",
+      "ts": "2026-12-04T20:38:16Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/979"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/ga",
+      "ts": "2026-12-04T20:21:10Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/ga/actions/runs/47417635706",
+      "workflow": "Auto-Update Demerzel Submodule"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/ga",
+      "ts": "2026-12-04T18:48:55Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/ga/actions/runs/47401643309",
+      "workflow": "Auto-Update Demerzel Submodule"
+    },
+    {
+      "action": "opened",
+      "actor": "claude[bot]",
+      "label": null,
+      "number": 423,
+      "repo": "GuitarAlchemist/tars",
+      "title": "[arch-refinement] cortex: RelationType predicate parsing reinvented 4x; MCP assert path skips it, dropping semantics to Custom",
+      "ts": "2026-12-04T16:43:08Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/tars/issues/423"
+    },
+    {
+      "actor": "spareilleux",
+      "branch": "main",
+      "conclusion": "failure",
+      "repo": "GuitarAlchemist/tars",
+      "ts": "2026-12-04T16:22:54Z",
+      "type": "ci",
+      "url": "https://github.com/GuitarAlchemist/tars/actions/runs/47373949492",
+      "workflow": "Architecture Refinement"
+    },
+    {
+      "action": "labeled",
+      "actor": "claude[bot]",
+      "label": "needs-triage",
+      "number": 423,
+      "repo": "GuitarAlchemist/tars",
+      "title": "[arch-refinement] cortex: RelationType predicate parsing reinvented 4x; MCP assert path skips it, dropping semantics to Custom",
+      "ts": "2026-12-04T16:22:43Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/tars/issues/423"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 328,
+      "repo": "GuitarAlchemist/ga",
+      "snippet": "## Chatbot QA snapshot degraded — 2026-12-04\n\nThe Chatbot QA snapshot workflow could not measure a real `pass_pct` today.\n\n- `ollama_ok`: false\n- `optic_ok`: true\n- `pass_pct`: `null`\n- `last_known_go",
+      "title": "[meta] Chatbot QA degradation",
+      "ts": "2026-12-04T06:42:27Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/328#issuecomment-7403759323"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-03 UTC — GA Chatbot QA durable snapshot delivery regressed, independently of the known backend degradation.** Natural [Dec 2 run 46780249017](https://github.com/GuitarAlchemist/ga/a",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-04T03:42:18Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7400362273"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 328,
+      "repo": "GuitarAlchemist/ga",
+      "snippet": "## Chatbot QA snapshot degraded — 2026-12-03\n\nThe Chatbot QA snapshot workflow could not measure a real `pass_pct` today.\n\n- `ollama_ok`: false\n- `optic_ok`: true\n- `pass_pct`: `null`\n- `last_known_go",
+      "title": "[meta] Chatbot QA degradation",
+      "ts": "2026-12-03T06:00:11Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/ga/issues/328#issuecomment-7369345229"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — Demerzel Q&A evidence misattributes a Show & Tell discussion as music-learning demand.** Natural [run 46880542247](https://github.com/GuitarAlchemist/Demerzel/actions/runs/",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-03T03:46:52Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7366927827"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GA operational PostgreSQL spike exposes reproducible-evidence transcript loss and queue boundaries.** OPEN [#978](https://github.com/GuitarAlchemist/ga/pull/978), head `007",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-03T03:46:50Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7366927197"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GA MongoDB loopback-binding repair merged.** [#974](https://github.com/GuitarAlchemist/ga/pull/974) merged 03:26:57Z (`c5555e62`), replacing all-interface published port wi",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-03T03:46:49Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7366926610"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GA contextual near-tie routing fix merged with actual hosted proof.** [#977](https://github.com/GuitarAlchemist/ga/pull/977) merged 03:27:29Z (`bd16fce4`). Exact candidate ",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-03T03:46:28Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7366920278"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga deterministic music and contextual correction batch landed.** GA #954/#955/#957/#958/#959/#961/#964 merged on Dec 1, addressing declined improvisation fo",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:06:05Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333532615"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga MongoDB host-binding security candidate.** Open [GA #974](https://github.com/GuitarAlchemist/ga/pull/974), `4bae06be`, changes published port from all in",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:06:03Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333532038"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga disk exhaustion mitigation landed.** [GA #969](https://github.com/GuitarAlchemist/ga/pull/969) merged at `2fd5ca7f`; author reports 0.13 GB free with ~18",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:06:02Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333531436"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga merge-queue workflow preparation landed, activation unproved.** [GA #971](https://github.com/GuitarAlchemist/ga/pull/971) merged at `7fbfe8f1`, adding me",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:06:00Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333530859"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga ONNX routing gate and per-case contextual ratchet landed.** [GA #963](https://github.com/GuitarAlchemist/ga/pull/963) merged at `df758498`; [GA #970](htt",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:05:58Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333530263"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga reproducible A/B harness landed, but its original success semantics need repair.** [GA #968](https://github.com/GuitarAlchemist/ga/pull/968) merged at `b",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:05:56Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333529683"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga independent music-theory oracle and long-session eval landed.** [GA #965](https://github.com/GuitarAlchemist/ga/pull/965) merged at `85e78236`; independe",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:05:55Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333529143"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-02 UTC — GuitarAlchemist/ga evaluation evidence can be false-green; fix candidate only.** [GA #975](https://github.com/GuitarAlchemist/ga/pull/975) (open, `de3d8e9e`) documents judg",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-02T03:05:25Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7333519931"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA Ollama removal candidate #962 regresses model-free Playwright startup.** [Exact-head CI 46562099432](https://github.com/GuitarAlchemist/ga/actions/runs/46562099432) fail",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:49:22Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300098139"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA ONNX routing gate now has hosted candidate-head proof.** Follow-up to the installer failure: [#963 exact-head run 46564252554](https://github.com/GuitarAlchemist/ga/acti",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:49:20Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300097645"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA contextual routing and streamed voicing parity landed together.** [#913](https://github.com/GuitarAlchemist/ga/pull/913) merged 02:10Z and [#933](https://github.com/Guit",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:32Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300083986"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — IX new Linux ixmux security-test failure, then natural green without implementation change.** [CI 46433569073](https://github.com/GuitarAlchemist/ix/actions/runs/4643356907",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:17Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300079581"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA CJK chord parsing defect isolated independently of translation.** OPEN [#961](https://github.com/GuitarAlchemist/ga/pull/961), head `ee5da09d`, identifies Unicode word-b",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:15Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300079082"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA routing-eval gate blocked before measurement by Ollama installer HTTP 618.** Direct [run 46557230489](https://github.com/GuitarAlchemist/ga/actions/runs/46557230489) log",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:13Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300078568"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA chatbot decorator simplification and targeted skill corrections landed.** [#930](https://github.com/GuitarAlchemist/ga/pull/930) merged (`04680d5d`); #949/#950/#951/#952",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:11Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300077971"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA OPTIC-K ranking and export identity fixes are merged.** [#945](https://github.com/GuitarAlchemist/ga/pull/945) merged 01:35:40Z (`2ce80ffd`); [#946](https://github.com/G",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:09Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300077442"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA legacy chatbot host retirement landed.** [#916](https://github.com/GuitarAlchemist/ga/pull/916) merged 01:43:55Z (`17fca55e`), removing GaChatbot.Api and its :5252 deplo",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:07Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300076905"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA Ollama chat-provider retirement candidate introduces a compatibility boundary.** OPEN [#962](https://github.com/GuitarAlchemist/ga/pull/962), head `4d099aa1`, removes Ga",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:05Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300076348"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA production Claude/ONNX launcher landed; operator deployment reported.** [#931](https://github.com/GuitarAlchemist/ga/pull/931) merged 02:08:29Z (`757f38ea`), pinning the",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:48:04Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300075807"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-12-01 UTC — GA natural main CI recovered after provider-default regression.** [#948](https://github.com/GuitarAlchemist/ga/pull/948) merged 2026-11-30T05:35:32Z; exact merge-head `07dc",
+      "title": "Automated Test Observations",
+      "ts": "2026-12-01T03:47:20Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7300063743"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA #947 proposes model-backed catalog personalization with bounded evidence.** OPEN [#947](https://github.com/GuitarAlchemist/ga/pull/947) changes practice-routine and circ",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:27Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267682560"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA additional deterministic music and follow-up correctness candidates remain OPEN.** [#955](https://github.com/GuitarAlchemist/ga/pull/955) reuses prior progression for ke",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:25Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267682130"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA multilingual deterministic-skill routing candidate exposes translation tradeoffs.** OPEN [#960](https://github.com/GuitarAlchemist/ga/pull/960) adds optional Haiku intak",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:24Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267681715"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA eval uncertainty becomes explicit in candidate #956.** OPEN [#956](https://github.com/GuitarAlchemist/ga/pull/956) adds case-level 95% intervals, repeated-run disagreeme",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:22Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267681249"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA #946 identifies a separate OPTIC-K export identity defect.** OPEN [#946](https://github.com/GuitarAlchemist/ga/pull/946) distinguishes muted, open and lowest-fretted str",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:20Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267680778"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA mutation testing now has natural scheduled delivery proof.** The initial dispatch [46218538547](https://github.com/GuitarAlchemist/ga/actions/runs/46218538547) completed",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:12:18Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267680266"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 73,
+      "repo": "GuitarAlchemist/.github",
+      "snippet": "**Observed 2026-11-29 UTC — GA Playwright startup repair is proven on candidate head, not main.** OPEN [#948](https://github.com/GuitarAlchemist/ga/pull/948) adds only explicit Ollama chat/embedding s",
+      "title": "Automated Test Observations",
+      "ts": "2026-11-30T03:11:47Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/.github/issues/73#issuecomment-7267672401"
+    },
+    {
+      "action": "opened",
+      "actor": "claude[bot]",
+      "label": null,
+      "number": 422,
+      "repo": "GuitarAlchemist/tars",
+      "title": "[arch-refinement] cortex: TarsWoTAgent duplicates its select-compile-execute pipeline and step-formatting logic",
+      "ts": "2026-11-26T17:55:05Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/tars/issues/422"
+    },
+    {
+      "action": "labeled",
+      "actor": "claude[bot]",
+      "label": "needs-triage",
+      "number": 422,
+      "repo": "GuitarAlchemist/tars",
+      "title": "[arch-refinement] cortex: TarsWoTAgent duplicates its select-compile-execute pipeline and step-formatting logic",
+      "ts": "2026-11-26T17:55:05Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/tars/issues/422"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 9,
+      "repo": "GuitarAlchemist/brickyard",
+      "state": "commented",
+      "title": null,
+      "ts": "2026-11-19T05:54:53Z",
+      "type": "review",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/9#pullrequestreview-5969998757"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 9,
+      "repo": "GuitarAlchemist/brickyard",
+      "snippet": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"197a8096c6a1e8150be6f161268f0f7ad96dd919\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"st",
+      "title": "The television plays closer to the live edge",
+      "ts": "2026-11-19T05:53:23Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/9#issuecomment-7001038697"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "number": 9,
+      "repo": "GuitarAlchemist/brickyard",
+      "title": null,
+      "ts": "2026-11-19T05:53:10Z",
+      "type": "pr",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/9"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 8,
+      "repo": "GuitarAlchemist/brickyard",
+      "state": "commented",
+      "title": null,
+      "ts": "2026-11-19T02:51:28Z",
+      "type": "review",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/8#pullrequestreview-5968609491"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 8,
+      "repo": "GuitarAlchemist/brickyard",
+      "snippet": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"ae38aca552fa92dbe2b713f514d770f004315ae7\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"st",
+      "title": "Delta's window on the television, through any Chromecast",
+      "ts": "2026-11-19T02:48:19Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/8#issuecomment-6998140105"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "number": 8,
+      "repo": "GuitarAlchemist/brickyard",
+      "title": null,
+      "ts": "2026-11-19T02:48:09Z",
+      "type": "pr",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/8"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "number": 7,
+      "repo": "GuitarAlchemist/brickyard",
+      "title": null,
+      "ts": "2026-11-17T23:03:01Z",
+      "type": "pr",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/7"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 6,
+      "repo": "GuitarAlchemist/brickyard",
+      "snippet": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"3ffa53a3d10ddebed36f315280dd48ee82c9d80e\",\"has_any_findings\":false,\"has_unresolved_findings\":false,\"",
+      "title": "The gateway's ffmpeg ends with it, however the gateway ends",
+      "ts": "2026-11-17T00:29:51Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/6#issuecomment-6933793711"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "number": 6,
+      "repo": "GuitarAlchemist/brickyard",
+      "title": null,
+      "ts": "2026-11-17T00:29:37Z",
+      "type": "pr",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/6"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 1,
+      "repo": "GuitarAlchemist/brickyard",
+      "state": "commented",
+      "title": null,
+      "ts": "2026-11-16T01:42:57Z",
+      "type": "review",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/1#pullrequestreview-5914133181"
+    },
+    {
+      "actor": "chatgpt-codex-connector[bot]",
+      "number": 1,
+      "repo": "GuitarAlchemist/brickyard",
+      "snippet": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"efff8014880e2cf5806c4eb695e9aa107c261534\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"st",
+      "title": "Show Delta's window on another device, over WebRTC",
+      "ts": "2026-11-16T01:40:32Z",
+      "type": "comment",
+      "url": "https://github.com/GuitarAlchemist/brickyard/pull/1#issuecomment-6904968199"
+    },
+    {
+      "action": "opened",
+      "actor": "spareilleux",
+      "label": null,
+      "number": 17,
+      "repo": "GuitarAlchemist/claude-plugins",
+      "title": "Ship the MIT notice with each installed plugin",
+      "ts": "2026-11-14T03:49:17Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/claude-plugins/issues/17"
+    },
+    {
+      "actor": "spareilleux",
+      "number": 9,
+      "repo": "GuitarAlchemist/claude-plugins",
+      "state": "commented",
+      "title": null,
+      "ts": "2026-11-14T03:22:22Z",
+      "type": "review",
+      "url": "https://github.com/GuitarAlchemist/claude-plugins/pull/9#pullrequestreview-5901231712"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "ready-for-human",
+      "number": 27,
+      "repo": "GuitarAlchemist/hari",
+      "title": "[Hari→Demerzel→IX] Propagate hex-merge purity fixes (key-collision fold, min-stamp, derived-cache step 0)",
+      "ts": "2026-11-14T02:31:44Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/hari/issues/27"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "ready-for-human",
+      "number": 29,
+      "repo": "GuitarAlchemist/hari",
+      "title": "[Ecosystem] Loop triage: 33 of 48 feedback loops are starved, dead, or write-only",
+      "ts": "2026-11-14T02:31:43Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/hari/issues/29"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "needs-triage",
+      "number": 31,
+      "repo": "GuitarAlchemist/hari",
+      "title": "[Design][Parked] Slice C: hari-mcp + harness binaries need a bounded architecture contract before reconsideration",
+      "ts": "2026-11-14T02:31:40Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/hari/issues/31"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "needs-triage",
+      "number": 32,
+      "repo": "GuitarAlchemist/hari",
+      "title": "[Research→Design] Propagation loses negatives: add a knowledge-order (pro,con) accumulator — bilattice A/B evidence",
+      "ts": "2026-11-14T02:31:37Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/hari/issues/32"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "ready-for-human",
+      "number": 33,
+      "repo": "GuitarAlchemist/hari",
+      "title": "[Design] Corroboration cap under-rates deductive refutations — evidence needs an epistemic-strength distinction",
+      "ts": "2026-11-14T02:31:34Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/hari/issues/33"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "needs-info",
+      "number": 6,
+      "repo": "GuitarAlchemist/ga-godot",
+      "title": "[Epic][GA-Godot] CP3D Construct: enter from Observatory and inspect a mission",
+      "ts": "2026-11-14T02:27:51Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/ga-godot/issues/6"
+    },
+    {
+      "action": "labeled",
+      "actor": "spareilleux",
+      "label": "ready-for-human",
+      "number": 9,
+      "repo": "GuitarAlchemist/demerzel-bot",
+      "title": "[Task] Extract and unit-test persona routing policy",
+      "ts": "2026-11-14T02:27:49Z",
+      "type": "issue",
+      "url": "https://github.com/GuitarAlchemist/demerzel-bot/issues/9"
+    }
+  ]
+}
